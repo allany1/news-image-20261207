@@ -1,0 +1,305 @@
+{
+ "also": [
+  [
+   "Houthi drone hits Riyadh tower",
+   "AJ"
+  ],
+  [
+   "Schumer won't seek re-election in 2028",
+   "AP"
+  ],
+  [
+   "MH370 search resumes after 12 years",
+   "AFP"
+  ],
+  [
+   "Brazil court may cut Bolsonaro term",
+   "AFP"
+  ],
+  [
+   "Ecuador landslide kills 5 children",
+   "AFP"
+  ],
+  [
+   "Zelenskyy: US snubbed Kyiv on G20",
+   "RTRS"
+  ],
+  [
+   "US Justice Dept jet visits Moscow",
+   "FD"
+  ],
+  [
+   "Le Pen meets Meloni on European ties",
+   "RTRS"
+  ],
+  [
+   "German president decries antisemitism",
+   "AP"
+  ],
+  [
+   "Sri Lanka arrests 120 in scam sweep",
+   "POL"
+  ],
+  [
+   "Modi to join Carney at Toronto rally",
+   "TOI"
+  ],
+  [
+   "Congress sweeps Ladakh polls, 50/97",
+   "HIN"
+  ],
+  [
+   "SpiceJet auditor doubts it can fly on",
+   "TOI"
+  ],
+  [
+   "BOJ to lift rates to 1.5% next week",
+   "Kyodo"
+  ],
+  [
+   "RBA to hold at 4.85%; RBNZ to hike to 3%",
+   "UOB"
+  ],
+  [
+   "Fed expected to hike 25bp on Wednesday",
+   "RTRS"
+  ],
+  [
+   "LG Energy halts output after hack; -5.5%",
+   "IL"
+  ],
+  [
+   "Samsung in $15B talks to buy Modexus",
+   "BBG"
+  ],
+  [
+   "Asia stocks slide; Taiwan down 4%",
+   "CNA"
+  ],
+  [
+   "Brent nears $93 after Fujairah strikes",
+   "IL"
+  ],
+  [
+   "958-page ruling: Man City knew of scheme",
+   "PL"
+  ],
+  [
+   "Gukesh draws Game 10; trails Sindarov 6-4",
+   "SPS"
+  ]
+ ],
+ "cards": [
+  {
+   "cat": "CONFLICT",
+   "cell": [
+    0,
+    0
+   ],
+   "headline": "US F-16 DOWNED BY FRIENDLY FIRE NEAR HORMUZ",
+   "n": 1,
+   "sheet": "A",
+   "source": "US military via Al Jazeera",
+   "status": "CONFIRMED",
+   "summary": "US says another US jet hit it by mistake; pilot safe.",
+   "why": "The Gulf escalation's cost in one jet."
+  },
+  {
+   "cat": "ENERGY",
+   "cell": [
+    0,
+    1
+   ],
+   "headline": "2 TANKERS ABLAZE AFTER HITTING MINES IN HORMUZ",
+   "n": 2,
+   "sheet": "A",
+   "source": "AFP",
+   "status": "CONFIRMED",
+   "summary": "Two tankers caught fire on mines in the oil chokepoint.",
+   "why": "Brent holds near $93 as shipping is hit."
+  },
+  {
+   "cat": "POLITICS",
+   "cell": [
+    0,
+    2
+   ],
+   "headline": "EISENKOT SAYS HE HAS VOTES TO OUST NETANYAHU",
+   "n": 3,
+   "sheet": "A",
+   "source": "Reuters",
+   "status": "TODAY",
+   "summary": "Ex-army chief says he has a government; vote this week.",
+   "why": "First path to end Netanyahu's rule."
+  },
+  {
+   "cat": "CONFLICT",
+   "cell": [
+    1,
+    0
+   ],
+   "headline": "ISRAELI STRIKE KILLS HAMAS MILITARY CHIEF IN GAZA",
+   "n": 4,
+   "sheet": "A",
+   "source": "IDF via Reuters",
+   "status": "CONFIRMED",
+   "summary": "Nafez Sabih and 3 commanders killed overnight in Gaza City.",
+   "why": "Top commander gone as talks stall."
+  },
+  {
+   "cat": "CONFLICT",
+   "cell": [
+    1,
+    1
+   ],
+   "headline": "98 KILLED IN COORDINATED ATTACKS IN NIGERIA",
+   "n": 5,
+   "sheet": "A",
+   "source": "Community leaders via AFP",
+   "status": "CONFIRMED",
+   "summary": "Gunmen hit Plateau State villages; toll at least 98.",
+   "why": "Nigeria's deadliest flare-up yet."
+  },
+  {
+   "cat": "DISASTER",
+   "cell": [
+    1,
+    2
+   ],
+   "headline": "26 KILLED IN CHINA'S DEADLIEST TUNNEL FIRE",
+   "n": 6,
+   "sheet": "A",
+   "source": "AP",
+   "status": "CONFIRMED",
+   "summary": "Truck fire in a Fujian highway tunnel killed 26 people.",
+   "why": "The deadliest road tunnel fire in years."
+  },
+  {
+   "cat": "MARKETS",
+   "cell": [
+    0,
+    0
+   ],
+   "headline": "NVIDIA LOSES $2.6 TRILLION SINCE OCTOBER PEAK",
+   "n": 7,
+   "sheet": "B",
+   "source": "Bloomberg",
+   "status": "TODAY",
+   "summary": "Down 11% Friday on AI-spending doubts; AI stocks -22%.",
+   "why": "The AI wobble drags markets down."
+  },
+  {
+   "cat": "CRYPTO",
+   "cell": [
+    0,
+    1
+   ],
+   "headline": "BITCOIN REBOUNDS 7% TO $47,250 AFTER $40K PLUNGE",
+   "n": 8,
+   "sheet": "B",
+   "source": "Bloomberg",
+   "status": "TODAY",
+   "summary": "Bounced off a $40,875 low hit on encryption-break fears.",
+   "why": "Crypto's wildest swing of the year."
+  },
+  {
+   "cat": "POLITICS",
+   "cell": [
+    0,
+    2
+   ],
+   "headline": "BARROW WINS 3RD TERM IN GAMBIA WITH 39.3%",
+   "n": 9,
+   "sheet": "B",
+   "source": "Electoral Commission via AFP",
+   "status": "OFFICIAL",
+   "summary": "Beat Darboe's 34.5% in a vote still cast with marbles.",
+   "why": "Jammeh's successor takes a third term."
+  },
+  {
+   "cat": "TECH",
+   "cell": [
+    1,
+    0
+   ],
+   "headline": "META REMOVES 1.5M TEEN ACCOUNTS IN AUSTRALIA",
+   "n": 10,
+   "sheet": "B",
+   "source": "Meta",
+   "status": "OFFICIAL",
+   "summary": "Removed since the landmark teen social-media ban began.",
+   "why": "First teen ban, enforced at scale."
+  },
+  {
+   "cat": "CONFLICT",
+   "cell": [
+    1,
+    1
+   ],
+   "headline": "16 KILLED IN ATTACK ON PAKISTAN MINE",
+   "n": 11,
+   "sheet": "B",
+   "source": "AP",
+   "status": "CONFIRMED",
+   "summary": "2,000 kg car bomb at Reko Diq; workers from 3 nations died.",
+   "why": "Hits a giant undeveloped Cu-Au deposit."
+  }
+ ],
+ "date_check": "DATE CHECK - excluded as dated 6 Dec: Verstappen's Abu Dhabi GP win · McLaren F1 appeal · Trump's Reagan Library speech. CONFIRMED = wire/agency · OFFICIAL = primary source · TODAY = still developing. All 33 items dated Mon 7 Dec 2026 · Sourced.",
+ "date_line": "Monday 7 December 2026",
+ "edition": "news-image-20261207",
+ "kicker": "A US F-16 is downed by friendly fire near Hormuz as two tankers burn on mines, Israel's opposition claims a new government, and 98 are killed in Nigeria.",
+ "masthead_right": "33 SOURCED STORIES · 6 CONTINENTS · ALL 7 DEC 2026 · UTC",
+ "numbers": [
+  [
+   "98",
+   "killed in Nigeria attacks"
+  ],
+  [
+   "26",
+   "killed in Fujian tunnel fire"
+  ],
+  [
+   "$2.6T",
+   "off Nvidia since Oct peak"
+  ],
+  [
+   "1.5M+",
+   "Australian teen accounts cut"
+  ],
+  [
+   "39.3%",
+   "Barrow vote share, Gambia"
+  ],
+  [
+   "958",
+   "pages in Man City ruling"
+  ]
+ ],
+ "timeline": [
+  [
+   "00:24",
+   "Brent $91.60, Gulf fears"
+  ],
+  [
+   "02:00",
+   "Nasdaq 23h trading in HK"
+  ],
+  [
+   "02:30",
+   "Nikkei flat; Kospi +0.7%"
+  ],
+  [
+   "04:00",
+   "2 S. Africans dead, Reko Diq"
+  ],
+  [
+   "04:31",
+   "BOJ may hike to 1.75%"
+  ],
+  [
+   "06:56",
+   "Bitcoin above $47,000"
+  ]
+ ]
+}
